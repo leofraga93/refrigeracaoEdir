@@ -1,37 +1,51 @@
-# Refrigeração Edir — Site Institucional
+# Refrigeração Edir
 
-Site institucional da **Refrigeração Edir**, desenvolvido conforme o documento de arquitetura do projeto.
+Site institucional para divulgar serviços de climatização e manutenção, apresentar diferenciais para clientes residenciais e empresariais e receber solicitações de orçamento pelo WhatsApp.
+
+## Status
+
+**Front-end implementado e pronto para deploy** (Vercel ou Netlify). Site responsivo, 100% front-end, sem backend nesta fase. Os dados exibidos, incluindo depoimentos, são fictícios/de demonstração.
 
 ## Stack
 
-- **Front-end:** React (JavaScript) + Vite
-- **Estilização:** Tailwind CSS
-- **Hospedagem sugerida:** Vercel ou Netlify
-- **Back-end:** Não aplicável nesta fase (100% front-end)
+- React 18
+- JavaScript
+- Vite
+- Tailwind CSS
 
-## Funcionalidades
+## Funcionalidades implementadas
 
-- Layout responsivo com dados fictícios (Unsplash)
-- Dupla audiência: **B2B** (PMOC) e **B2C** (orçamento residencial)
-- Componentes: `ServiceCard`, `TestimonialCard`, `MultiStepForm`
-- Wizard de orçamento em 3 passos com integração WhatsApp (`wa.me`)
+- Apresentação institucional dos serviços.
+- Seções para atendimento residencial e empresarial.
+- Destaque de manutenção preventiva e PMOC.
+- Seção de depoimentos (conteúdo de demonstração) e informações de contato.
+- Formulário de orçamento em três etapas.
+- Abertura de conversa no WhatsApp com os dados da solicitação.
+- Layout responsivo.
 
 ## Como executar
 
+Pré-requisitos: Node.js e npm.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Acesse [http://localhost:5173](http://localhost:5173).
+A interface fica disponível em `http://localhost:5173`.
 
-## Build para produção
+Para build e preview:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Deploy
+## Testes e CI
 
-O projeto está pronto para deploy na **Vercel** ou **Netlify** — basta conectar o repositório e apontar o build command para `npm run build` e o output para `dist`.
+Não foram identificados testes automatizados ou workflow de GitHub Actions no repositório.
+
+## Repositório e contato
+
+- Repositório: https://github.com/leofraga93/refrigeracaoEdir
+- LinkedIn: https://linkedin.com/in/leofraga93
